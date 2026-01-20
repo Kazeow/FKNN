@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Sistem Klasifikasi Hipertensi</title>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="left">
+        <div class="title">
+            SISTEM KLASIFIKASI <br>
+            HIPERTENSI
+        </div>
+    </div>
+
+    <div class="form-section">
+        <form method="POST">
+
+            <label>Nama Pasien</label>
+            <input type="text" name="nama" required>
+
+            <label>TDS (Tekanan Darah Sistolik)</label>
+            <input type="number" name="tds" required>
+
+            <label>TDD (Tekanan Darah Diastolik)</label>
+            <input type="number" name="tdd" required>
+
+            <button type="submit">PREDIKSI</button>
+        </form>
+
+        <div class="result-box">
+            <b>HASIL PREDIKSI :</b><br><br>
+            {{ hasil }}
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
