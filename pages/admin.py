@@ -372,7 +372,7 @@ else:
     st.subheader("Evaluasi Kinerja Model FKNN")
 
     # ================= BACA DATA LATIH =================
-    df = pd.read_csv(DATA_LATIH)
+    df = pd.read_csv("data_normalisasi.csv")
     if df.empty:
         st.warning("Data latih kosong. Tambahkan data terlebih dahulu di menu Data Latih.")
         st.stop()
@@ -515,4 +515,3 @@ else:
         st.subheader("Classification Report")
         st.dataframe(df_report, use_container_width=True)
 
-    # ================= CATATAN =================
