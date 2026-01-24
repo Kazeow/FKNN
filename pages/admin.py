@@ -401,7 +401,7 @@ else:
     # ================= TOMBOL EKSEKUSI =================
     if st.button("Hitung Evaluasi Model"):
         y_true, y_pred = [], []
-        k, m = 3, 2  # parameter FKNN
+        k, m = 5, 2  # parameter FKNN
 
         # ================= MODE LOOCV =================
         if mode == "Gunakan Data Latih (LOOCV)":
